@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_5r2"
+#EXTINF:-1 tvg-name="O Show de Truman" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3mEoGWyJCZTSoYyjFD3gFd6hzU4.jpg" group-title="FILMES / COMÉDIA ♥️",O Show de Truman
+http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776451.mp4
