@@ -51,7 +51,7 @@ http://170.84.165.204/Record_HD/index.m3u8
 http://200.77.176.130:8000/udp/224.0.0.4:49152
 #EXTINF:-1 tvg-name="Record News (720p)" tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" group-title="Canais abertos",Record News (720p)
 https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8
-#EXTINF:-1 tvg-name="Rede TV! Mais (720p)" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" group-title="Canais abertos",Rede TV! Mais (720p)
+#EXTINF:-1 tvg-name="Rede TV! Mais (720p)" tvg-logo="https://yt3.googleusercontent.com/oaHYaEPLssW5_yv1We9bALrQiTmQDvQr48Bc2SP1m5z352jlNWpFmSnIJn6xXVVZ8N-uzzK0rlU=s900-c-k-c0x00ffffff-no-rj" group-title="Canais abertos",Rede TV! Mais (720p)
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-name="RedeTV! Parana (1080p)" tvg-logo="https://i.imgur.com/D8R0Af4.png" group-title="Canais abertos",RedeTV! Parana (1080p)
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
@@ -121,9 +121,9 @@ https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8
 https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
 #EXTINF:-1 tvg-name="MTV Shore" tvg-logo="https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png" group-title="Canais abertos",MTV Shore
 https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8
-#EXTINF:-1 tvg-name="Petlovers TV (720p)" tvg-logo="https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png" group-title="Canais abertos",Petlovers TV (720p)
+#EXTINF:-1 tvg-name="Petlovers TV (720p)" tvg-logo="https://play-lh.googleusercontent.com/ksUZTYo6cgpHVFVuu6T3V_t0XnRCtlpo9Y_u1qZbE8IEFIUGDKr1KIs_66AvpDG_6OQOAcN3qFm74JRAycK5" group-title="Canais abertos",Petlovers TV (720p)
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
-#EXTINF:-1 tvg-name="TV+Pet" tvg-logo="https://www.tvmaispet.com.br/images/tvpet-logo.png" group-title="Canais abertos",TV+Pet
+#EXTINF:-1 tvg-name="TV+Pet" tvg-logo="https://play-lh.googleusercontent.com/mQ9Uejh12N1DX8HKPRiy9t2gUoteTmBVFYHiSX4lAZOdAcVdNYfxLWYlPLPDkNq6zk6Gq4oLAS16Isn2TLrc" group-title="Canais abertos",TV+Pet
 https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 #EXTINF:-1 tvg-name="Detetives Medicos" tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png" group-title="Canais abertos",Detetives Medicos
 https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
