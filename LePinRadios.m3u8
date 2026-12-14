@@ -57,11 +57,11 @@ http://xfer.hirschmilch.de:8000/chillout.opus
 http://usa10.fastcast4u.com:2420/stream
 #EXTINF:-1 tvg-name="Radio 4: Rock & Pop Argentino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/Radio_rockpop.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="" group-title="Rock Pop 70s 80s Argentina",Radio 4: Rock & Pop Argentino
 https://radio.eduneu.eu:8030/radio.mp3
-#EXTINF:-1 tvg-name="Goodly Words Radio" tvg-logo="https://goodlywordsradio.com/wp-content/uploads/2022/11/pexels-wallace-chuck-3587478__1_-removebg-preview.png" tvg-id="" group-title="Reggae",Goodly Words Radio
+#EXTINF:-1 tvg-name="Goodly Words Radio" tvg-logo="https://cdn-profiles.tunein.com/s303231/images/logog.jpg?t=1" tvg-id="" group-title="Reggae",Goodly Words Radio
 http://s3.voscast.com:10922/stream
-#EXTINF:-1 tvg-name="Brahms" tvg-logo="https://thumb.wikimedia.org/wikipedia/de/thumb/a/a6/Brahms_%28Unternehmen%29_logo.svg/1280px-Brahms_%28Unternehmen%29_logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="" group-title="Brahms Classical Romantic Masterpiece Symphonies Melodic Piano Works Orchestral Emotional Chamber Music Virtuoso Timeless Elegant Majestic Iconic Grand Complex Thoughtful Profound brahms classical romantic masterpiece symphonies melodic piano works orchestral emotional chamber music virtuoso timeless elegant majestic iconic grand complex thoughtful profound",Brahms
+#EXTINF:-1 tvg-name="Brahms" tvg-logo="https://thumb.wikimedia.org/wikipedia/de/thumb/a/a6/Brahms_%28Unternehmen%29_logo.svg/330px-Brahms_%28Unternehmen%29_logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="" group-title="Brahms Classical Romantic Masterpiece Symphonies Melodic Piano Works Orchestral Emotional Chamber Music Virtuoso Timeless Elegant Majestic Iconic Grand Complex Thoughtful Profound brahms classical romantic masterpiece symphonies melodic piano works orchestral emotional chamber music virtuoso timeless elegant majestic iconic grand complex thoughtful profound",Brahms
 http://radio.hearme.fm:9060/stream
-#EXTINF:-1 tvg-name="Real Mix - Hyperpop + indie" tvg-logo="https://remixdjpool.com/wp-content/uploads/2025/07/Hyper-Pop.png" tvg-id="" group-title="hyperpop",Real Mix - Hyperpop + indie
+#EXTINF:-1 tvg-name="Real Mix - Hyperpop + indie" tvg-logo="https://www.sjsreview.com/wp-content/uploads/2022/03/HYPERPOP_-900x552.png" tvg-id="" group-title="hyperpop",Real Mix - Hyperpop + indie
 http://radio2.djnicknice.com:8060/radio.mp3
 #EXTINF:-1 tvg-name="Dutch Delite DnB radio" tvg-logo="https://i.scdn.co/image/ab6761610000e5ebf1599a508ba4b43d05f1a28f" tvg-id="" group-title="Drum&Bass Neurofunk Liquid Drum&Bass Intelligent Drum&Bass",Dutch Delite DnB radio
 http://radio.dutchdelite.nl:8000/dnb
@@ -113,79 +113,79 @@ http://solid2.streamupsolutions.com:24914/stream
 http://mscp4.live-streams.nl:8180/autodj.mp3
 #EXTINF:-1 tvg-name="baden.fm Relax" tvg-logo="https://assets.radioplayer.org/276/276164/600/600/kyag5w01.png" tvg-id="" group-title="Relax",baden.fm Relax
 http://frontend.streams.baden.fm/badenfm-relax/stream/mp3?aggregator=icecastdirectory
-#EXTINF:-1 tvg-name="SolidCast 192 kbits (TestStream)" tvg-logo="" tvg-id="" group-title="Techno Rave 90s Rave Electronic",SolidCast 192 kbits (TestStream)
+#EXTINF:-1 tvg-name="SolidCast 192 kbits (TestStream)" tvg-logo="https://castgroupbi-clientes.azurewebsites.net/Content/Images/logo-cast-fundo-escuro.png" tvg-id="" group-title="Techno Rave 90s Rave Electronic",SolidCast 192 kbits (TestStream)
 https://stream.solid-software.net/stream?yp=86d845
-#EXTINF:-1 tvg-name="Lietus" tvg-logo="" tvg-id="" group-title="Lietuviska Muzika",Lietus
+#EXTINF:-1 tvg-name="Lietus" tvg-logo="https://play-lh.googleusercontent.com/ffDxtgz4vc38ivCsCdxSwsZYtJ04MDcfk8zLQkk8pi6_PUcqnd-TAwV5CuaJsZSeykmb70VsblaTMuHAGgA3ow" tvg-id="" group-title="Lietuviska Muzika",Lietus
 http://m-1-origin.data.lt:8000/lietus/mp3
-#EXTINF:-1 tvg-name="Chill EDM" tvg-logo="" tvg-id="" group-title="Chill EDM Mellow Melodic Uplifting Downtempo Emotional Feel-Good Atmospheric Dreamy Smooth Synths Relaxed Ambient Elements Soft Bass Chill Vibes Easy Listening Soothing Groovy Sunset Vibes Light Beats Soulful chill edm mellow melodic uplifting downtempo emotional feel-good atmospheric dreamy smooth synths relaxed ambient elements soft bass chill vibes easy listening soothing groovy sunset vibes light beats soulful",Chill EDM
+#EXTINF:-1 tvg-name="Chill EDM" tvg-logo="https://i.scdn.co/image/ab67616d0000b273c3d242ca2cf81cb3bb95d7e4" tvg-id="" group-title="Chill EDM Mellow Melodic Uplifting Downtempo Emotional Feel-Good Atmospheric Dreamy Smooth Synths Relaxed Ambient Elements Soft Bass Chill Vibes Easy Listening Soothing Groovy Sunset Vibes Light Beats Soulful chill edm mellow melodic uplifting downtempo emotional feel-good atmospheric dreamy smooth synths relaxed ambient elements soft bass chill vibes easy listening soothing groovy sunset vibes light beats soulful",Chill EDM
 http://radio.hearme.fm:9830/stream
-#EXTINF:-1 tvg-name="SolidCast HIFI (TestStream)" tvg-logo="" tvg-id="" group-title="Techno Rave 90s Rave Electronic",SolidCast HIFI (TestStream)
+#EXTINF:-1 tvg-name="SolidCast HIFI (TestStream)" tvg-logo="https://modernhifinut.com/wp-content/uploads/2026/07/MHN_logo_white.png" tvg-id="" group-title="Techno Rave 90s Rave Electronic",SolidCast HIFI (TestStream)
 https://stream.solid-software.net/flac?yp=f64aee
-#EXTINF:-1 tvg-name="Lotus Radio (studio stream)" tvg-logo="" tvg-id="" group-title="Pop",Lotus Radio (studio stream)
+#EXTINF:-1 tvg-name="Lotus Radio (studio stream)" tvg-logo="https://media.licdn.com/dms/image/v2/C560BAQH8hoCDOguveQ/company-logo_200_200/company-logo_200_200/0/1630584322485/lotus_broadcasting_logo?e=2147483647&v=beta&t=Sfpr3W-4g3i3P49snG6mMLLDMi8CXIl0YvVeOOeSs74" tvg-id="" group-title="Pop",Lotus Radio (studio stream)
 http://lotusradio.ru:8000/lotus-studio
-#EXTINF:-1 tvg-name="Provoda.ch LEGACY MP3" tvg-logo="" tvg-id="" group-title="Experimental Witch House Ambient Electronic",Provoda.ch LEGACY MP3
+#EXTINF:-1 tvg-name="Provoda.ch LEGACY MP3" tvg-logo="https://i.scdn.co/image/ab67616d0000b2734c443f33574bef340f2a5133" tvg-id="" group-title="Experimental Witch House Ambient Electronic",Provoda.ch LEGACY MP3
 http://station.waveradio.org:8000/provodach-low.mp3
-#EXTINF:-1 tvg-name="EL-Stacja" tvg-logo="" tvg-id="" group-title="Electronic",EL-Stacja
+#EXTINF:-1 tvg-name="EL-Stacja" tvg-logo="https://cdn-radiotime-logos.tunein.com/s107431g.png" tvg-id="" group-title="Electronic",EL-Stacja
 http://radio.el-stacja.pl:8000/elstacjamp3
-#EXTINF:-1 tvg-name="Radio Sailung" tvg-logo="" tvg-id="" group-title="Genre1 Genre2",Radio Sailung
+#EXTINF:-1 tvg-name="Radio Sailung" tvg-logo="https://radio-and-podcast.nepalipatro.com.np/api/public/radio/v1/radio/logo/236" tvg-id="" group-title="Genre1 Genre2",Radio Sailung
 http://live.itech.host:9174/live
-#EXTINF:-1 tvg-name="EL-Stacja" tvg-logo="" tvg-id="" group-title="Electronic",EL-Stacja
+#EXTINF:-1 tvg-name="EL-Stacja" tvg-logo="https://oetpai.fra1.digitaloceanspaces.com/new_images/radioapp_59301.jpg" tvg-id="" group-title="Electronic",EL-Stacja
 http://radio.el-stacja.pl:8000/elstacja320mp3
-#EXTINF:-1 tvg-name="90.5 The Night" tvg-logo="" tvg-id="" group-title="AAA",90.5 The Night
+#EXTINF:-1 tvg-name="90.5 The Night" tvg-logo="https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84f3ca25ee91090aa2cb02e97c" tvg-id="" group-title="AAA",90.5 The Night
 http://streaming.wbjb.net:443/905-MP3-High
-#EXTINF:-1 tvg-name="RadioSputnik.nl" tvg-logo="" tvg-id="" group-title="Techno",RadioSputnik.nl
+#EXTINF:-1 tvg-name="RadioSputnik.nl" tvg-logo="https://images.seeklogo.com/logo-png/47/2/radio-sputnik-logo-png_seeklogo-478594.png" tvg-id="" group-title="Techno",RadioSputnik.nl
 http://radiosputnik.nl:8002/sputnik
-#EXTINF:-1 tvg-name="SITO - WWW.MIAMIVICERADIO.IT" tvg-logo="" tvg-id="" group-title="various",SITO - WWW.MIAMIVICERADIO.IT
+#EXTINF:-1 tvg-name="SITO - WWW.MIAMIVICERADIO.IT" tvg-logo="https://play-lh.googleusercontent.com/u1yjj1sR_lrYCVfxjriz_GrSB2DDxSMtGj903iQkphhmfXWvSgxuuFvhN5TB1yiTrbZuOhWGKv33UM2z1VtWDA" tvg-id="" group-title="various",SITO - WWW.MIAMIVICERADIO.IT
 http://nr12.newradio.it:8682/stream
-#EXTINF:-1 tvg-name="1Mix Radio - Only the Best House Music.." tvg-logo="" tvg-id="" group-title="House",1Mix Radio - Only the Best House Music..
+#EXTINF:-1 tvg-name="1Mix Radio - Only the Best House Music.." tvg-logo="https://1mix.co.uk/images/1mix-logo-480x270.jpg" tvg-id="" group-title="House",1Mix Radio - Only the Best House Music..
 http://fr2.1mix.co.uk:9000/192hb
-#EXTINF:-1 tvg-name="Lietus" tvg-logo="" tvg-id="" group-title="Lietuviska Muzika",Lietus
+#EXTINF:-1 tvg-name="Lietus" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQhfzHhAsMCxIOU3RhdGlvblByb2ZpbGUYgICQxaffrQkMogEEemVubw/image/?u=1661609169000" tvg-id="" group-title="Lietuviska Muzika",Lietus
 http://m-1-origin.data.lt:8000/lietus/aacp64
-#EXTINF:-1 tvg-name="MayhemFM" tvg-logo="" tvg-id="" group-title="Trance",MayhemFM
+#EXTINF:-1 tvg-name="MayhemFM" tvg-logo="https://mayhemradio.com.au/wp-content/uploads/2024/10/mayhem-logo.png" tvg-id="" group-title="Trance",MayhemFM
 http://cressida.shoutca.st:8065/live369
-#EXTINF:-1 tvg-name="Radio Gamma Gioiosa" tvg-logo="" tvg-id="" group-title="Pop",Radio Gamma Gioiosa
+#EXTINF:-1 tvg-name="Radio Gamma Gioiosa" tvg-logo="https://www.gammagioiosa.net/radio/sites/default/files/logo_radio.png" tvg-id="" group-title="Pop",Radio Gamma Gioiosa
 http://95.110.186.253:8000/gammagioiosa.aac
-#EXTINF:-1 tvg-name="CYBERGROKR AI RADIO" tvg-logo="" tvg-id="" group-title="AI Music Electronic Pop",CYBERGROKR AI RADIO
+#EXTINF:-1 tvg-name="CYBERGROKR AI RADIO" tvg-logo="https://play-lh.googleusercontent.com/fiaFLYOAaIwUfGH3iXVLFUCJMOQIXRKAvw1v8VNiGNOmZbifou-2Zq3oxsMkcqGynEauEwJ_gzoEvN1Okc-L4g=s0-br30" tvg-id="" group-title="AI Music Electronic Pop",CYBERGROKR AI RADIO
 https://cybergrokr-stream.cybergrokr.workers.dev/stream.mp3
-#EXTINF:-1 tvg-name="ESTRELLA 92.3 FM" tvg-logo="" tvg-id="" group-title="Tropical",ESTRELLA 92.3 FM
+#EXTINF:-1 tvg-name="ESTRELLA 92.3 FM" tvg-logo="https://cdn-profiles.tunein.com/s102466/images/logog.png?t=1" tvg-id="" group-title="Tropical",ESTRELLA 92.3 FM
 http://c13.radioboss.fm:8187/autodj
-#EXTINF:-1 tvg-name="Radioparty.pl - House" tvg-logo="" tvg-id="" group-title="House ProgressiveHouse DeepHouse DiscoHouse Hits",Radioparty.pl - House
+#EXTINF:-1 tvg-name="Radioparty.pl - House" tvg-logo="https://cdn-profiles.tunein.com/s53934/images/logog.jpg?t=1" tvg-id="" group-title="House ProgressiveHouse DeepHouse DiscoHouse Hits",Radioparty.pl - House
 http://s2.radioparty.pl:8000/house
-#EXTINF:-1 tvg-name="Piers" tvg-logo="" tvg-id="" group-title="Other",Piers
+#EXTINF:-1 tvg-name="Piers" tvg-logo="https://pier.digital/static_assets/images/rebranding/pier-square-logo-512.png" tvg-id="" group-title="Other",Piers
 http://c32.radioboss.fm:8480/autodj
-#EXTINF:-1 tvg-name="BEST Radio (28Kbps)" tvg-logo="" tvg-id="" group-title="EDM Trance Progressive Vocal Uplifting",BEST Radio (28Kbps)
+#EXTINF:-1 tvg-name="BEST Radio (28Kbps)" tvg-logo="https://play-lh.googleusercontent.com/ioCMLoO0hbKBgD00ID2Ox9-ucv2ivdOSWBn_Mnc8Nzsjal_RHsbkvnGUZuYlkymGzC5QYmsZJIFemZYFco02" tvg-id="" group-title="EDM Trance Progressive Vocal Uplifting",BEST Radio (28Kbps)
 http://stream.radiobest.eu:8000/28
-#EXTINF:-1 tvg-name="WUCF_QL" tvg-logo="" tvg-id="" group-title="Jazz",WUCF_QL
+#EXTINF:-1 tvg-name="WUCF_QL" tvg-logo="https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1184145270%2F1317323594003%2F1%2Foriginal.20260508-183011?w=2000&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C640%2C640&s=5ff5ddd9083628fcbe89b2d81aeed720" tvg-id="" group-title="Jazz",WUCF_QL
 http://peridot.streamguys.com:7830/WUCF_QL
-#EXTINF:-1 tvg-name="Radioparty.pl - Vocal Trance" tvg-logo="" tvg-id="" group-title="VocalTrance Electronic Dance Hits",Radioparty.pl - Vocal Trance
+#EXTINF:-1 tvg-name="Radioparty.pl - Vocal Trance" tvg-logo="https://play-lh.googleusercontent.com/62ysaaSFc10lBtxjlUPEZwebp131KYZ_u315BQwYGvI_9gJOf9WSQVLT4iqnYuwkGGCUr9JjFBRpj4Ia0H1R" tvg-id="" group-title="VocalTrance Electronic Dance Hits",Radioparty.pl - Vocal Trance
 http://s2.radioparty.pl:8000/vocaltrance
-#EXTINF:-1 tvg-name="Charleston Radio International unofficial streaming test" tvg-logo="" tvg-id="" group-title="Live",Charleston Radio International unofficial streaming test
+#EXTINF:-1 tvg-name="Charleston Radio International unofficial streaming test" tvg-logo="https://static.wixstatic.com/media/373d0f_34475ea94f824b7e920f677fc1eb0eaa~mv2.png/v1/fill/w_320,h_320,al_c,q_85,enc_avif,quality_auto/Untitled%20design%20(10).png" tvg-id="" group-title="Live",Charleston Radio International unofficial streaming test
 http://radio.dyne.org:8000/charlestonradiointernational.mp3
-#EXTINF:-1 tvg-name="1Mix Radio - Only the Best House Music.." tvg-logo="" tvg-id="" group-title="House",1Mix Radio - Only the Best House Music..
+#EXTINF:-1 tvg-name="1Mix Radio - Only the Best House Music.." tvg-logo="https://1mix.co.uk/images/1mix-logo-480x270.jpg" tvg-id="" group-title="House",1Mix Radio - Only the Best House Music..
 http://fr2.1mix.co.uk:9000/128hb
-#EXTINF:-1 tvg-name="Radio Euvropa" tvg-logo="" tvg-id="" group-title="independent pop rock",Radio Euvropa
+#EXTINF:-1 tvg-name="Radio Euvropa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/Logo_Europa_FM_2018.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="" group-title="independent pop rock",Radio Euvropa
 http://radio-amerigano.fablesh.com:80/radio-euvropa.mp3
-#EXTINF:-1 tvg-name="EstaÃ§Ã£o Vectra Muzkitto Dumangue" tvg-logo="" tvg-id="" group-title="Psychedelic Electronic Music",EstaÃ§Ã£o Vectra Muzkitto Dumangue
+#EXTINF:-1 tvg-name="EstaÃ§Ã£o Vectra Muzkitto Dumangue" tvg-logo="https://img.jocar.com.br/28137_250.jpg" tvg-id="" group-title="Psychedelic Electronic Music",EstaÃ§Ã£o Vectra Muzkitto Dumangue
 http://vectra.psybrazil.com.br:9000/dumangue
-#EXTINF:-1 tvg-name="Piterpan" tvg-logo="" tvg-id="" group-title="Dance",Piterpan
+#EXTINF:-1 tvg-name="Piterpan" tvg-logo="https://cdn.awsli.com.br/2742/2742527/logo/logo-piter-pan-77adu2i9yn.jpg" tvg-id="" group-title="Dance",Piterpan
 http://ice01.fluidstream.net:80/piterpan.mp3
-#EXTINF:-1 tvg-name="Radioparty.pl - Energy2000" tvg-logo="" tvg-id="" group-title="Energy2000 Techno Dance Club Hits",Radioparty.pl - Energy2000
+#EXTINF:-1 tvg-name="Radioparty.pl - Energy2000" tvg-logo="https://play-lh.googleusercontent.com/62ysaaSFc10lBtxjlUPEZwebp131KYZ_u315BQwYGvI_9gJOf9WSQVLT4iqnYuwkGGCUr9JjFBRpj4Ia0H1R" tvg-id="" group-title="Energy2000 Techno Dance Club Hits",Radioparty.pl - Energy2000
 http://s1.radioparty.pl:8000/energy2000
-#EXTINF:-1 tvg-name="Omnia.9" tvg-logo="" tvg-id="" group-title="Lietuviska Muzika",Omnia.9
+#EXTINF:-1 tvg-name="Omnia.9" tvg-logo="https://media.licdn.com/dms/image/v2/D4D0BAQEA5vvx5Kk4yQ/company-logo_200_200/B4DZbEqpyhGwAI-/0/1747056238136/omniadc_logo?e=2147483647&v=beta&t=qibq1TeukRe10GxN3xSVEpu7_vLZqSw2oQZtEjMzmV0" tvg-id="" group-title="Lietuviska Muzika",Omnia.9
 http://m-1-origin.data.lt:8000/lietus/aacp96
-#EXTINF:-1 tvg-name="The Cyborg I.M." tvg-logo="" tvg-id="" group-title="EDM Dubstep House amp Trance",The Cyborg I.M.
+#EXTINF:-1 tvg-name="The Cyborg I.M." tvg-logo="https://www.shutterstock.com/image-vector/cyborg-logo-mascot-e-sport-600w-1300208503.jpg" tvg-id="" group-title="EDM Dubstep House amp Trance",The Cyborg I.M.
 http://s4.voscast.com:8866/stream
-#EXTINF:-1 tvg-name="FMÈÈîH" tvg-logo="" tvg-id="" group-title="various",FMÈÈîH
+#EXTINF:-1 tvg-name="FMÈÈîH" tvg-logo="https://c8.alamy.com/comp/2RJ95JJ/fma-circle-letter-logo-design-with-circle-and-ellipse-shape-fma-ellipse-letters-with-typographic-style-the-three-initials-form-a-circle-logo-fma-ci-2RJ95JJ.jpg" tvg-id="" group-title="various",FMÈÈîH
 http://us3.internet-radio.com:8419/live
-#EXTINF:-1 tvg-name="Dance Wave!" tvg-logo="" tvg-id="" group-title="Club Dance Electronic House Trance",Dance Wave!
+#EXTINF:-1 tvg-name="Dance Wave!" tvg-logo="https://br.radio.net/300/dancewave.png?version=060f7d93e1a273287ca9b3c8fb9b63a2b99dd04a" tvg-id="" group-title="Club Dance Electronic House Trance",Dance Wave!
 http://stream3.dancewave.online:8080/dance.mp3
-#EXTINF:-1 tvg-name="Radio WoW" tvg-logo="" tvg-id="" group-title="DANCE",Radio WoW
+#EXTINF:-1 tvg-name="Radio WoW" tvg-logo="https://play-lh.googleusercontent.com/3nHIhYZ5M4EDuFPQuB_rsHx1gKxf2hMcvOU0FDrN9hYdtsJGEQuv45WxL8WzpReaqCobf_LFipGa95opAC5IFg" tvg-id="" group-title="DANCE",Radio WoW
 http://ice10.fluidstream.net:8080/fluid_wow.aac
-#EXTINF:-1 tvg-name="Club Dance Online" tvg-logo="" tvg-id="" group-title="Club House Trance Dance",Club Dance Online
+#EXTINF:-1 tvg-name="Club Dance Online" tvg-logo="https://img.magnific.com/free-vector/night-club-neon-sign_1262-19605.jpg?semt=ais_hybrid&w=740&q=80" tvg-id="" group-title="Club House Trance Dance",Club Dance Online
 http://stream.clubdance.online:8000/live.mp3
-#EXTINF:-1 tvg-name="Reo re Fenua" tvg-logo="" tvg-id="" group-title="Assorted Folk Traditional",Reo re Fenua
+#EXTINF:-1 tvg-name="Reo re Fenua" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/009/129/427/small/reo-logo-reo-letter-reo-letter-logo-design-initials-reo-logo-linked-with-circle-and-uppercase-monogram-logo-reo-typography-for-technology-business-and-real-estate-brand-vector.jpg" tvg-id="" group-title="Assorted Folk Traditional",Reo re Fenua
 http://s2.voscast.com:12630/stream
-#EXTINF:-1 tvg-name="[BunkerTV]" tvg-logo="" tvg-id="" group-title="Minimal Techhouse Techno Club",[BunkerTV]
+#EXTINF:-1 tvg-name="[BunkerTV]" tvg-logo="https://freight.cargo.site/t/original/i/70e4264f18b1803b4d395beed80b666c40cd80d4fecde6f8cc16b13878960496/TheBunker_Logo_1-1920x1080.jpg" tvg-id="" group-title="Minimal Techhouse Techno Club",[BunkerTV]
 http://bunkertv.club:8001/bunkertv
 #EXTINF:-1 tvg-name="Rádio Destak FM" tvg-logo="" tvg-id="" group-title="Forró Popular",Rádio Destak FM
 http://cast9.midiazdx.com.br:7066/stream
