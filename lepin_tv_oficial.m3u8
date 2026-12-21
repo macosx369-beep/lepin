@@ -2,9 +2,9 @@
 #EditorM3U8-Categories:["Entretenimento","Esportes","Filmes e S\u00E9ries","Canais abertos","Not\u00EDcias","Pets","Portugal","Music","Variedades","Canais Pluto TV","x"]
 #EXTINF:-1 tvg-id="History.br" group-title="Entretenimento" tvg-logo="https://nhd.org/wp-content/uploads/2022/11/Copy-of-Copy-of-39673730_History_Logo_2015_RGB_Black_type-1.png" tvg-quality="720p",History
 http://170.83.16.50/HISTORY/index.m3u8
-#EXTINF:-1 tvg-name="A&E" tvg-logo="https://images.seeklogo.com/logo-png/21/3/ae-network-logo-png_seeklogo-219139.png" group-title="Entretenimento",A&E
+#EXTINF:-1 tvg-name="A&E" tvg-logo="https://i.postimg.cc/64t1STcJ/ae.png" group-title="Entretenimento",A&E
 http://79.127.238.228:14551
-#EXTINF:-1 tvg-id="AXN.br" group-title="Entretenimento" tvg-logo="https://download.logo.wine/logo/AXN_(Portuguese_TV_channel)/AXN_(Portuguese_TV_channel)-Logo.wine.png" tvg-quality="720p",AXN
+#EXTINF:-1 tvg-id="AXN.br" group-title="Entretenimento" tvg-logo="https://i.postimg.cc/rRMYbzj2/axn.png" tvg-quality="720p",AXN
 http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-name="MTV Com o Ex" tvg-logo="https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoPNG.png" group-title="Entretenimento",MTV Com o Ex
 https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8
