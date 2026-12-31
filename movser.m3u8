@@ -1,11 +1,3 @@
 #EXTM3U
-#EXTINF:-1,06 - Inteligência artificial, conclusões precipitadas e reais
-https://playlist.example.invalid/06-conclusoes-precipitadas.m3u8
-#EXTINF:-1,07 - Ética também significa não atribuir intenções sem provas
-https://playlist.example.invalid/07-etica-sem-suposicoes.m3u8
-#EXTINF:-1,08 - Modo técnico ativado, tribunal desativado
+#EXTINF:-1,08 - Modo técnico
 https://playlist.example.invalid/08-modo-tecnico.m3u8
-#EXTINF:-1,09 - Respeito ao usuário: atualização altamente recomendada
-https://playlist.example.invalid/09-respeito-ao-usuario.m3u8
-#EXTINF:-1,10 - Próxima versão: mais análise, menos acusações
-https://playlist.example.invalid/10-mais-analise-menos-acusacoes.m3u8
